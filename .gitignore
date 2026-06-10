@@ -1,0 +1,45 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Ll]astBuildVersion
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.VC.opendb
+
+# Visual Studio
+.vs/
+*.sln.ide/
+
+# Rider
+.idea/
+*.sln.iml
+
+# macOS
+.DS_Store
+*.swp
+*.lock
+
+# Windows
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Asset Store tools
+[Pp]ackages/[Aa]sset[Ss]tore/
